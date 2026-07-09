@@ -37,13 +37,9 @@ I'm available on [LinkedIn](https://linkedin.com/in/khushi-motwani) and reachabl
 
 ## The Receipts 🧾
 
-![Khushi's GitHub stats](https://github-readme-stats.vercel.app/api?username=khushimotwani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khushimotwani&layout=compact&theme=tokyonight&hide_border=true)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=khushimotwani&theme=tokyonight&hide_border=true)
 
-> Note: the top languages card above reflects the languages of the code I've pushed to public repos, not my skill level or how much I use each language. A lot of my strongest work lives in private and hackathon repos.
+> Note: my public commit history only tells part of the story. A lot of my strongest work lives in private and hackathon repos, so the streak above undersells the amount of code that actually gets brewed here.
 
 ## My Espresso Bar ⚙️
 
