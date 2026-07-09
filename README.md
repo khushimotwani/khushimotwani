@@ -35,12 +35,6 @@ Underneath it all I'm grounded in **DSA**, **OOP**, **System Design**, **Distrib
 
 I'm available on [LinkedIn](https://linkedin.com/in/khushi-motwani) and reachable at [khushimotwani276@gmail.com](mailto:khushimotwani276@gmail.com). Check out my [portfolio](https://khushimotwani.vercel.app). First cup's on me.
 
-## The Receipts 🧾
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=khushimotwani&theme=tokyonight&hide_border=true)
-
-> Note: my public commit history only tells part of the story. A lot of my strongest work lives in private and hackathon repos, so the streak above undersells the amount of code that actually gets brewed here.
-
 ## My Espresso Bar ⚙️
 
 ![My Skills](https://skillicons.dev/icons?i=python,rust,c,cpp,java,mysql,js,ts,pytorch,tensorflow,sklearn,nodejs,express,flask,django,redis,mongodb,postgres,bun,react,nextjs,threejs,tailwind,html,css,docker,aws,git,github,linux,vercel)
