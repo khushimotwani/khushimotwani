@@ -43,8 +43,6 @@ I'm available on [LinkedIn](https://linkedin.com/in/khushi-motwani) and reachabl
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=khushimotwani&theme=tokyonight&hide_border=true)
 
-![Profile Views](https://komarev.com/ghpvc/?username=khushimotwani&color=6F4E37&style=flat&label=Profile+Views)
-
 > Note: the top languages card above reflects the languages of the code I've pushed to public repos, not my skill level or how much I use each language. A lot of my strongest work lives in private and hackathon repos.
 
 ## My Espresso Bar ⚙️
